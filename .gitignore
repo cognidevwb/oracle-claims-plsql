@@ -1,0 +1,6 @@
+bin/
+obj/
+.cw/
+.cognidev/
+*.user
+.DS_Store
